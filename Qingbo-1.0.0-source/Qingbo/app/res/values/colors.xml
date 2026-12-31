@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#0E1014</color>
+    <color name="surface">#181B22</color>
+    <color name="surface2">#232833</color>
+    <color name="text">#F5F6F8</color>
+    <color name="text2">#9AA3B2</color>
+    <color name="accent">#FB7299</color>
+    <color name="accent_blue">#00AEEC</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="icon_bg">#0E1014</color>
+    <color name="chip_selected_bg">#33FB7299</color>
+    <color name="chip_selected_stroke">#FB7299</color>
+    <color name="ripple">#33FFFFFF</color>
+    <color name="bar_bg">#D9000000</color>
+    <color name="panel_bg">#F0181B22</color>
+</resources>
